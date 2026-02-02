@@ -1,0 +1,29 @@
+.search {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    width: 60%;
+}
+
+.search input{
+    border: solid 2px black;
+    border-radius: 0.5em 0 0 0.5em;
+    flex: 1;
+    padding-left: 3em;
+}
+
+.search_button {
+    border: solid 2px black;
+    border-left: none;
+    border-radius: 0 0.5em 0.5em 0;
+    padding: 0 1em;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+* {
+    box-sizing: border-box;
+}
